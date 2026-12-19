@@ -1,0 +1,30 @@
+{
+  "model": "LinearRegression",
+  "features": [
+    "skill_cover",
+    "text_cos"
+  ],
+  "coefficients": [
+    0.1973,
+    2.0597
+  ],
+  "intercept": 0.4093,
+  "importance": {
+    "skill_cover": 0.3398,
+    "text_cos": 0.6602
+  },
+  "quality_factor": "0.55 + 0.45 * quality",
+  "cv_accuracy": 0.5413,
+  "cv_weighted_kappa": 0.4232,
+  "cv_spearman": 0.554,
+  "cv_rho": 0.5648,
+  "cv_pair_acc": 0.7734,
+  "n": 301,
+  "excluded": {
+    "hard_pass": "留一法去掉后一致率 +0.0100，ρ=0.0257，视为噪声",
+    "type_sim": "留一法去掉后一致率 +0.0164，负贡献",
+    "sal_fit": "线上模型从未使用（诊断脚本 0.5 填充的 artifact）",
+    "quality": "线上模型从未使用（诊断脚本 0.5 填充的 artifact）"
+  },
+  "model_choice_note": "301 条小样本下 GBR(150,d2) 过拟合：线性模型 OOF ρ 0.5648 > GBR 0.5061，pair_acc 0.7734 > 0.7421，CV Acc 0.5413 > 0.5084，κ 0.4232 > 0.3576。"
+}

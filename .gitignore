@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.pfx
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
+*.orig
+logs/
+tmp/
+temp/
+output/

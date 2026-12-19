@@ -1,0 +1,132 @@
+{
+  "generated": "2026-12-01 20:37",
+  "n": 301,
+  "version": "v4_linear_oof",
+  "picked": "constrained",
+  "method": {
+    "joint_free": "三切点联合搜索，最大化一致率（无分布约束）",
+    "constrained": "三切点联合搜索 + 各档占比与人工分布偏差 ≤ 10pp",
+    "quantile": "五档评级占比对齐人工4档占比（纯相对位置）"
+  },
+  "thresholds": {
+    "B": 32.0,
+    "A": 52.2,
+    "S": 74.8,
+    "SSS": 87.1
+  },
+  "old_thresholds": {
+    "SSS": 90.0,
+    "S": 75.0,
+    "A": 60.0,
+    "B": 40.0
+  },
+  "candidates": {
+    "constrained": {
+      "thresholds": {
+        "B": 32.0,
+        "A": 52.2,
+        "S": 74.8,
+        "SSS": 87.1
+      },
+      "accuracy": 0.5615,
+      "weighted_kappa": 0.444,
+      "spearman": 0.5597
+    },
+    "quantile": {
+      "thresholds": {
+        "B": 37.1,
+        "A": 52.1,
+        "S": 73.6,
+        "SSS": 87.1
+      },
+      "accuracy": 0.5316,
+      "weighted_kappa": 0.4198,
+      "spearman": 0.5597
+    },
+    "joint_free": {
+      "thresholds": {
+        "B": 32.0,
+        "A": 52.2,
+        "S": 74.8,
+        "SSS": 87.1
+      },
+      "accuracy": 0.5615,
+      "weighted_kappa": 0.444,
+      "spearman": 0.5597
+    },
+    "old": {
+      "thresholds": {
+        "SSS": 90.0,
+        "S": 75.0,
+        "A": 60.0,
+        "B": 40.0
+      },
+      "accuracy": 0.485,
+      "weighted_kappa": 0.3854,
+      "spearman": 0.5597
+    }
+  },
+  "baseline_all_majority": {
+    "level": 2,
+    "accuracy": 0.4186
+  },
+  "cv_evaluation": {
+    "accuracy": 0.5413,
+    "accuracy_std": 0.0678,
+    "weighted_kappa": 0.4232,
+    "spearman": 0.554,
+    "folds": [
+      {
+        "accuracy": 0.623,
+        "weighted_kappa": 0.5476,
+        "spearman": 0.6579
+      },
+      {
+        "accuracy": 0.5167,
+        "weighted_kappa": 0.4079,
+        "spearman": 0.5984
+      },
+      {
+        "accuracy": 0.6167,
+        "weighted_kappa": 0.4474,
+        "spearman": 0.4737
+      },
+      {
+        "accuracy": 0.5,
+        "weighted_kappa": 0.3333,
+        "spearman": 0.4297
+      },
+      {
+        "accuracy": 0.45,
+        "weighted_kappa": 0.3797,
+        "spearman": 0.6101
+      }
+    ]
+  },
+  "oof_ranking": {
+    "spearman": 0.5648,
+    "pair_acc": 0.7734
+  },
+  "manual_distribution": {
+    "0": 11,
+    "1": 91,
+    "2": 126,
+    "3": 73
+  },
+  "score_stats": {
+    "mean": 61.4,
+    "std": 16.5,
+    "min": 32.0,
+    "max": 100.3,
+    "p50": 60.2,
+    "p90": 85.9
+  },
+  "cap_rules_suggested": {
+    "skill_all_missing": 31.0,
+    "degree_fail": 51.2,
+    "years_fail": 73.8,
+    "city_fail": 73.8,
+    "note": "封顶值由阈值推导（落在目标档的顶部），改阈值时自动跟随。"
+  },
+  "note": "v4：线性模型替代 GBR；阈值用 5 折 OOF 分数标定。无偏 CV Acc 0.5413±0.0678、κ 0.4232、ρ 0.5540；OOF ρ 0.5648、pair_acc 0.7734。candidates 里的 OOF 一致率含阈值搜索轻微乐观，论文以 cv_evaluation 为准。"
+}

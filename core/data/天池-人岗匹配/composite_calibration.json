@@ -1,0 +1,203 @@
+{
+  "generated": "2026-11-30 20:37",
+  "n": 301,
+  "task": "综合分权重 w：final = w×匹配 + (1-w)×成功率",
+  "old_weight": {
+    "w_match": 0.6,
+    "w_success": 0.4,
+    "note": "无来源，属工程手感值"
+  },
+  "single_engine": {
+    "match": {
+      "rho_manual": 0.6569,
+      "auc_satisfied": 0.4088
+    },
+    "success": {
+      "rho_manual": -0.2305,
+      "auc_satisfied": 0.6164
+    }
+  },
+  "sweep": [
+    {
+      "w_match": 0.0,
+      "rho_match": -0.2305,
+      "pair_acc": 0.391,
+      "auc_satisfied": 0.6164
+    },
+    {
+      "w_match": 0.05,
+      "rho_match": -0.1988,
+      "pair_acc": 0.4072,
+      "auc_satisfied": 0.6132
+    },
+    {
+      "w_match": 0.1,
+      "rho_match": -0.1662,
+      "pair_acc": 0.4223,
+      "auc_satisfied": 0.6089
+    },
+    {
+      "w_match": 0.15,
+      "rho_match": -0.122,
+      "pair_acc": 0.4429,
+      "auc_satisfied": 0.6032
+    },
+    {
+      "w_match": 0.2,
+      "rho_match": -0.0714,
+      "pair_acc": 0.4662,
+      "auc_satisfied": 0.5961
+    },
+    {
+      "w_match": 0.25,
+      "rho_match": -0.0185,
+      "pair_acc": 0.4908,
+      "auc_satisfied": 0.5868
+    },
+    {
+      "w_match": 0.3,
+      "rho_match": 0.0481,
+      "pair_acc": 0.5226,
+      "auc_satisfied": 0.5738
+    },
+    {
+      "w_match": 0.35,
+      "rho_match": 0.1227,
+      "pair_acc": 0.5585,
+      "auc_satisfied": 0.5592
+    },
+    {
+      "w_match": 0.4,
+      "rho_match": 0.2095,
+      "pair_acc": 0.5977,
+      "auc_satisfied": 0.5428
+    },
+    {
+      "w_match": 0.45,
+      "rho_match": 0.3028,
+      "pair_acc": 0.642,
+      "auc_satisfied": 0.5239
+    },
+    {
+      "w_match": 0.5,
+      "rho_match": 0.3977,
+      "pair_acc": 0.6867,
+      "auc_satisfied": 0.5035
+    },
+    {
+      "w_match": 0.55,
+      "rho_match": 0.4748,
+      "pair_acc": 0.7249,
+      "auc_satisfied": 0.4871
+    },
+    {
+      "w_match": 0.6,
+      "rho_match": 0.5351,
+      "pair_acc": 0.7559,
+      "auc_satisfied": 0.4706
+    },
+    {
+      "w_match": 0.65,
+      "rho_match": 0.5784,
+      "pair_acc": 0.7789,
+      "auc_satisfied": 0.4576
+    },
+    {
+      "w_match": 0.7,
+      "rho_match": 0.6044,
+      "pair_acc": 0.7931,
+      "auc_satisfied": 0.4457
+    },
+    {
+      "w_match": 0.75,
+      "rho_match": 0.6233,
+      "pair_acc": 0.8029,
+      "auc_satisfied": 0.4372
+    },
+    {
+      "w_match": 0.8,
+      "rho_match": 0.6376,
+      "pair_acc": 0.8109,
+      "auc_satisfied": 0.4306
+    },
+    {
+      "w_match": 0.85,
+      "rho_match": 0.6465,
+      "pair_acc": 0.8156,
+      "auc_satisfied": 0.4231
+    },
+    {
+      "w_match": 0.9,
+      "rho_match": 0.6524,
+      "pair_acc": 0.8188,
+      "auc_satisfied": 0.4166
+    },
+    {
+      "w_match": 0.95,
+      "rho_match": 0.6565,
+      "pair_acc": 0.8213,
+      "auc_satisfied": 0.413
+    },
+    {
+      "w_match": 1.0,
+      "rho_match": 0.6569,
+      "pair_acc": 0.8166,
+      "auc_satisfied": 0.4088
+    }
+  ],
+  "best_for_manual_match": {
+    "w_match": 1.0,
+    "rho_match": 0.6569,
+    "pair_acc": 0.8166,
+    "auc_satisfied": 0.4088
+  },
+  "best_for_satisfied": {
+    "w_match": 0.0,
+    "rho_match": -0.2305,
+    "pair_acc": 0.391,
+    "auc_satisfied": 0.6164
+  },
+  "plateau": [
+    0.9,
+    0.95,
+    1.0
+  ],
+  "at_old_weight": {
+    "w_match": 0.6,
+    "rho_match": 0.5351,
+    "pair_acc": 0.7559,
+    "auc_satisfied": 0.4706
+  },
+  "at_pure_match": {
+    "w_match": 1.0,
+    "rho_match": 0.6569,
+    "pair_acc": 0.8166,
+    "auc_satisfied": 0.4088
+  },
+  "cv_picked_w": {
+    "folds": [
+      1.0,
+      0.95,
+      0.95,
+      1.0,
+      1.0
+    ],
+    "oos_rho_mean": 0.6559
+  },
+  "bootstrap_argmax_hist": {
+    "0.80": 3,
+    "0.85": 7,
+    "0.90": 41,
+    "0.95": 199,
+    "1.00": 250
+  },
+  "bootstrap_n": 500,
+  "conflict": true,
+  "verdict": "双目标互斥：以人工匹配分为目标时最优 w=1.00，以 satisfied 为目标时最优 w=0.00。两个引擎回答的是不同问题，不存在同时讨好两个目标的中间权重；任何非 0/1 的权重都只是折中，无法用数据证明其正确性。",
+  "action": "综合分降级为展示用参考值（不参与评级、不作结论），权重取标定峰值的保守形式。",
+  "final_weight": {
+    "w_match": 1.0,
+    "w_success": 0.0
+  },
+  "elapsed_seconds": 16.6
+}
